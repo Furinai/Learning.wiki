@@ -1,4 +1,3 @@
-Welcome to the Learning wiki!
 ## 简介
 
 基于 SpringCloud 和 Vue3 的 在线学习平台
